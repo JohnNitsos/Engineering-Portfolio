@@ -337,7 +337,7 @@ var still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // motto typer
 (function(){
-  var W=["Build it.","Test it.","Break it.","Understand it.","Make it better."],el=$("word"),i=0,n=W[0].length,del=false;
+  var W=["Build it.","Test it.","Break it."],el=$("word"),i=0,n=W[0].length,del=false;
   if(still){el.textContent="Build it. Test it. Break it.";return}
   (function tick(){
     var w=W[i];
